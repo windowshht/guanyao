@@ -1,0 +1,15 @@
+{
+  "name": "观爻 · 六爻排盘",
+  "short_name": "观爻",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#8b4a22",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

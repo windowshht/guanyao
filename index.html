@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>观爻 · 在线六爻排盘与六十四卦速查</title>
+<meta name="description" content="三枚铜钱，六次成爻。观爻在浏览器本地完成六爻起卦与排盘，排出本卦、变卦、纳甲、六亲、世应、六神与旬空，并附六十四卦速查与读盘方法。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="观爻">
+<meta name="applicable-device" content="pc,mobile">
+<meta name="theme-color" content="#8b4a22">
+<link rel="canonical" href="https://windowshht.github.io/guanyao/index.html">
+<link rel="alternate" hreflang="zh-CN" href="https://windowshht.github.io/guanyao/index.html">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="manifest" href="site.webmanifest">
+<link rel="sitemap" type="application/xml" title="站点地图" href="sitemap.xml">
+<link rel="stylesheet" href="assets/css/style.css?v=7">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="观爻 · 六爻排盘">
+<meta property="og:title" content="观爻 · 在线六爻排盘与六十四卦速查">
+<meta property="og:description" content="三枚铜钱，六次成爻。观爻在浏览器本地完成六爻起卦与排盘，排出本卦、变卦、纳甲、六亲、世应、六神与旬空，并附六十四卦速查与读盘方法。">
+<meta property="og:url" content="https://windowshht.github.io/guanyao/index.html">
+
+
+</head>
+<body id="top">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" id="siteHeader">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html" aria-label="观爻首页">
+      <span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16M4 8h6.5M13.5 8H20M4 12h16M4 16h6.5M13.5 16H20M4 20h16"/></svg></span><span class="brand__text">观爻</span><span class="brand__sub">六爻排盘</span>
+    </a>
+    <nav class="site-nav" id="siteNav" aria-label="主导航"><a class="nav-link" href="index.html" aria-current="page">首页</a><a class="nav-link" href="paipan.html">在线排盘</a><a class="nav-link" href="liushisi.html">六十四卦</a><a class="nav-link" href="zhuanggu.html">装卦规则</a><a class="nav-link" href="yongshen.html">取用神</a><a class="nav-link" href="jiegua.html">解卦方法</a><a class="nav-link" href="rumen.html">新手指南</a><a class="btn btn--primary btn--small nav-cta" href="paipan.html">开始排盘</a></nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__head">
+      <p class="eyebrow">本地起卦 · 不上传</p>
+      <h1>六爻排盘</h1>
+      <p class="hero__lead">把所问之事收成一句话，自初爻摇到上爻。本卦、变卦、八宫、纳甲、六亲、世应、旬空与用神提示一起排出。起卦与排盘都在浏览器本地完成，问题和卦象不会上传。</p>
+      <div class="hero__tags"><span class="pill pill--primary">本地计算</span><span class="pill">无需登录</span><span class="pill">六十四卦全收录</span><span class="pill">支持手动录入</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <section class="cast-card" id="paipan" data-liuyao-tool aria-labelledby="castTitle">
+  <div class="cast-card__head">
+    <div><h2 id="castTitle">三枚铜钱，摇出六爻</h2><p>自下而上摇六次，本卦、变卦、纳甲、六亲、世应、旬空会一起排出来。已经起好的卦，也可以在「手动录入」里补排。</p></div>
+    <span class="cast-card__badge">本地排盘 · 不上传</span>
+  </div>
+  <div class="cast-layout">
+    <form class="cast-form" onsubmit="return false">
+      <div class="cast-form__hint">起卦与排盘需要启用 JavaScript。所有计算都在你的浏览器里完成，只有主动点「保存到本机」才会写入 localStorage。</div>
+      <div class="field"><label for="fCategory">问事类别</label><select name="category" id="fCategory">
+        <option value="wealth">求财与收入</option><option value="career">事业与工作</option>
+        <option value="love">感情与婚姻</option><option value="health">健康与身体</option>
+        <option value="study">学业与考试</option><option value="home">家宅与家庭</option>
+        <option value="travel">出行与搬迁</option><option value="legal">官非与纠纷</option>
+        <option value="lost">失物与寻人</option><option value="contract">文书与合同</option>
+        <option value="children">子女与晚辈</option><option value="parents">长辈与父母</option>
+        <option value="other">其他事项</option></select>
+        <span class="field__hint" data-category-hint>妻财为钱与物，子孙为财源，兄弟为分夺。</span></div>
+      <div class="field"><label for="fTime">起卦时间（北京时间）</label>
+        <div class="field-inline"><input type="datetime-local" name="time" id="fTime" required>
+        <button class="btn btn--secondary btn--small" type="button" data-action="now">用此刻</button></div>
+        <span class="field__hint">月建按节气分月，时间统一按北京时间解释。</span></div>
+      <div class="field" data-gender-field hidden><label for="fGender">性别（感情类用）</label>
+        <select name="gender" id="fGender"><option value="male">男</option><option value="female">女</option></select></div>
+      <div class="field"><label for="fQuestion">所问之事（选填，只留在本机）</label>
+        <input type="text" name="question" id="fQuestion" maxlength="120" placeholder="例如：这笔货款月底前能到账吗？">
+        <span class="field__hint">建议一事一卦，对象、动作、时间写清楚。</span></div>
+      <div class="cast-actions">
+        <button class="btn btn--primary btn--wide" type="button" data-action="cast-first">摇第一爻</button>
+        <button class="btn btn--secondary" type="button" data-action="cast-all">一次摇完</button>
+        <button class="btn btn--ghost" type="button" data-action="undo">撤销上一爻</button>
+        <button class="btn btn--ghost" type="button" data-action="reset">重来</button>
+      </div>
+      <details class="manual-panel" data-manual><summary>手动录入六爻</summary>
+        <p class="field__hint" style="margin-bottom:12px">按你摇出的实际爻值选：三个字是老阴 6，一背两字是少阳 7，两背一字是少阴 8，三个背是老阳 9。初爻在最下面，别记反。</p>
+        <div class="manual-grid"><div class="manual-row"><label for="mv0">初爻</label><select id="mv0" data-manual-value><option value="6">老阴 · 6（三个字）</option><option value="7" selected>少阳 · 7（一背两字）</option><option value="8">少阴 · 8（两背一字）</option><option value="9">老阳 · 9（三个背）</option></select></div><div class="manual-row"><label for="mv1">二爻</label><select id="mv1" data-manual-value><option value="6">老阴 · 6（三个字）</option><option value="7" selected>少阳 · 7（一背两字）</option><option value="8">少阴 · 8（两背一字）</option><option value="9">老阳 · 9（三个背）</option></select></div><div class="manual-row"><label for="mv2">三爻</label><select id="mv2" data-manual-value><option value="6">老阴 · 6（三个字）</option><option value="7" selected>少阳 · 7（一背两字）</option><option value="8">少阴 · 8（两背一字）</option><option value="9">老阳 · 9（三个背）</option></select></div><div class="manual-row"><label for="mv3">四爻</label><select id="mv3" data-manual-value><option value="6">老阴 · 6（三个字）</option><option value="7" selected>少阳 · 7（一背两字）</option><option value="8">少阴 · 8（两背一字）</option><option value="9">老阳 · 9（三个背）</option></select></div><div class="manual-row"><label for="mv4">五爻</label><select id="mv4" data-manual-value><option value="6">老阴 · 6（三个字）</option><option value="7" selected>少阳 · 7（一背两字）</option><option value="8">少阴 · 8（两背一字）</option><option value="9">老阳 · 9（三个背）</option></select></div><div class="manual-row"><label for="mv5">上爻</label><select id="mv5" data-manual-value><option value="6">老阴 · 6（三个字）</option><option value="7" selected>少阳 · 7（一背两字）</option><option value="8">少阴 · 8（两背一字）</option><option value="9">老阳 · 9（三个背）</option></select></div></div>
+        <button class="btn btn--secondary btn--wide" type="button" data-action="manual" style="margin-top:14px">按此排盘</button>
+      </details>
+    </form>
+    <div class="cast-stage">
+      <div class="cast-status" data-status role="status" aria-live="polite">还没有开始。把问题收成一句话，再点「摇第一爻」。</div>
+      <div class="slots" data-slots></div>
+      <div data-result></div>
+    </div>
+  </div>
+</section>
+    <section class="history" data-history hidden aria-labelledby="historyTitle">
+  <div class="history__head"><h2 id="historyTitle">本机保存的排盘</h2>
+    <button class="btn btn--ghost btn--small" type="button" data-action="clear-history">清空记录</button></div>
+  <p class="field__hint" style="margin-bottom:12px">只存在这台设备的浏览器里，换设备或清空浏览器数据后不会再出现。</p>
+  <div class="history-list" data-history-list></div>
+</section>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <div class="section__head"><p class="eyebrow">先看懂盘面</p><h2>六爻排盘排的是什么</h2>
+      <p>六爻不是把六十四卦背成吉凶签。它把一件具体的事拆成六个位置，再用六亲、世应、月建日辰和动爻，去看这件事缺什么、卡在哪、哪一方更有力。</p></div>
+    <div class="grid grid--4">
+      <div class="card"><span class="card__num">01</span><h3>六亲</h3><p>父母、兄弟、子孙、妻财、官鬼。问什么事，就在盘里找对应的那一类；不上卦，就查它伏在哪一爻之下。六亲把人和事换算成同一套关系。</p></div>
+      <div class="card"><span class="card__num">02</span><h3>世应</h3><p>世是自己，应是对方、环境或事情的另一头。世应之间的生克，是关系的第一层：谁在付出、谁在观望，先在这里看出轮廓。</p></div>
+      <div class="card"><span class="card__num">03</span><h3>月建日辰</h3><p>起卦当下的时间坐标。月建定旺衰，日辰定生克；同一个卦换一个月来问，分量会变。卦辞给方向，月日给轻重。</p></div>
+      <div class="card"><span class="card__num">04</span><h3>动爻变爻</h3><p>老阳老阴会动，指出变化发生的位置；变卦给出动完之后的方向。静爻不是没用，动爻也不是越多越好，先看与用神有关的那一爻。</p></div>
+    </div>
+    <div class="callout"><strong>先记住一句话：卦名是结构，不是结论。</strong>
+      <p>同一个乾卦，用神旺而得生，和用神空破无根，读出来是两件事。本站会给用神、旺衰和动变提示，但不替你下「成」或「不成」的判词。</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head"><p class="eyebrow">排盘流程</p><h2>一张盘是怎么排出来的</h2>
+      <p>从问题到盘面，通常是五步。每一步都可以单独学，读的时候要连起来看。</p></div>
+    <div class="steps">
+      <div class="step"><span class="step__num">01</span><div><h3>定问题：一句话里要有对象和时间</h3>
+        <p>「这笔货款月底前能不能到账」比「我最近财运怎么样」好读。对象、时间、可验证的结果，三样至少占两样；否则用神没有落点，动爻也无从谈起。</p>
+        <a class="text-link" href="rumen.html">新手怎么问</a></div></div>
+      <div class="step"><span class="step__num">02</span><div><h3>摇六爻：自下而上，六次成卦</h3>
+        <p>三枚铜钱同时掷出，记下字背，从初爻往上记。三个背是老阳 9，三个字是老阴 6，两背一字是少阴 8，一背两字是少阳 7。</p>
+        <a class="text-link" href="paipan.html">打开在线排盘</a></div></div>
+      <div class="step"><span class="step__num">03</span><div><h3>装卦：给每一爻配上关系</h3>
+        <p>先定八宫与五行，再纳甲、排六亲、安世应、起六神、标旬空。装卦是把卦象翻译成可读的关系网；顺序错了，后面的用神和旺衰都会偏。</p>
+        <a class="text-link" href="zhuanggu.html">装卦规则</a></div></div>
+      <div class="step"><span class="step__num">04</span><div><h3>取用神：把问题落到一类六亲上</h3>
+        <p>问钱看妻财，问工作看官鬼，问文书看父母，问子女看子孙。用神不上卦就找伏神，两现就分主次；取错用神，后面看得再细也是偏的。</p>
+        <a class="text-link" href="yongshen.html">取用神的方法</a></div></div>
+      <div class="step"><span class="step__num">05</span><div><h3>看旺衰与动变：定轻重，找变化</h3>
+        <p>用神在月建日辰下是旺是衰，有没有空破；动爻是生它还是克它，变爻是回头生还是回头克。最后再看世应与六神，把关系收拢成一句人话。</p>
+        <a class="text-link" href="jiegua.html">解卦方法</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <div class="section__head"><p class="eyebrow">问法练习</p><h2>问题问得越小，盘越好读</h2>
+      <p>六爻擅长回答「这件事接下来会怎样」，不擅长回答「我这辈子会怎样」。把大问题拆小，不是降低标准，是让盘面有可验证的落点。</p></div>
+    <div class="compare">
+      <div class="compare__col"><h3>容易问空的问题</h3>
+        <div class="compare__item">「我这辈子财运怎么样？」<span>没有具体对象和时间，妻财无处落点。</span></div>
+        <div class="compare__item">「他到底爱不爱我？」<span>把关系问成是非题，盘里读不出可观察的动作。</span></div>
+        <div class="compare__item">「要不要换工作？」<span>选项没有时间边界，动爻的指向难对齐。</span></div>
+      </div>
+      <div class="compare__col"><h3>可以改问</h3>
+        <div class="compare__item">「这笔拖了两个月的货款，月底前能到账吗？」<span>对象、金额与时间都在，妻财有落点。</span></div>
+        <div class="compare__item">「这段关系三个月内会不会有一次明确的见面或表态？」<span>改成可观察的结果，世应与动爻才有参照。</span></div>
+        <div class="compare__item">「如果月底前辞职，新 offer 能否在两个月内落定？」<span>把选择拆成时间与结果，再看官鬼与父母。</span></div>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:18px;font-size:14px">具体不是把细节堆满，而是让「成」与「不成」有清楚的边界：钱到账、合同签、面试过、人见面。先把问题写下来，删掉形容词，留下对象、动作和时间。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head"><p class="eyebrow">六十四卦速查</p><h2>六十四卦，按八宫排</h2>
+      <p>八宫不是吉凶分类，是纳甲与世应的坐标系。先知道卦属哪一宫，六亲才有参照；再记本宫、一世到五世、游魂、归魂的顺序，世应就不用死背。</p></div>
+    <div class="palace-block"><h3>乾宫 · 金</h3><div class="palace-links">
+<a href="gua/01-qian.html">乾为天</a>
+<a href="gua/44-gou.html">天风姤</a>
+<a href="gua/33-dun.html">天山遁</a>
+<a href="gua/12-pi.html">天地否</a>
+<a href="gua/20-guan.html">风地观</a>
+<a href="gua/23-bo.html">山地剥</a>
+<a href="gua/35-jin.html">火地晋</a>
+<a href="gua/14-dayou.html">火天大有</a>
+</div></div>
+<div class="palace-block"><h3>坎宫 · 水</h3><div class="palace-links">
+<a href="gua/29-kan.html">坎为水</a>
+<a href="gua/60-jie2.html">水泽节</a>
+<a href="gua/03-zhun.html">水雷屯</a>
+<a href="gua/63-jiji.html">水火既济</a>
+<a href="gua/49-ge.html">泽火革</a>
+<a href="gua/55-feng.html">雷火丰</a>
+<a href="gua/36-mingyi.html">地火明夷</a>
+<a href="gua/07-shi.html">地水师</a>
+</div></div>
+<div class="palace-block"><h3>艮宫 · 土</h3><div class="palace-links">
+<a href="gua/52-gen.html">艮为山</a>
+<a href="gua/22-bi2.html">山火贲</a>
+<a href="gua/26-dachu.html">山天大畜</a>
+<a href="gua/41-sun.html">山泽损</a>
+<a href="gua/38-kui.html">火泽睽</a>
+<a href="gua/10-lv.html">天泽履</a>
+<a href="gua/61-zhongfu.html">风泽中孚</a>
+<a href="gua/53-jian2.html">风山渐</a>
+</div></div>
+<div class="palace-block"><h3>震宫 · 木</h3><div class="palace-links">
+<a href="gua/51-zhen.html">震为雷</a>
+<a href="gua/16-yu.html">雷地豫</a>
+<a href="gua/40-jie.html">雷水解</a>
+<a href="gua/32-heng.html">雷风恒</a>
+<a href="gua/46-sheng.html">地风升</a>
+<a href="gua/48-jing.html">水风井</a>
+<a href="gua/28-daguo.html">泽风大过</a>
+<a href="gua/17-sui.html">泽雷随</a>
+</div></div>
+<div class="palace-block"><h3>巽宫 · 木</h3><div class="palace-links">
+<a href="gua/57-xun.html">巽为风</a>
+<a href="gua/09-xiaoxu.html">风天小畜</a>
+<a href="gua/37-jiaren.html">风火家人</a>
+<a href="gua/42-yi2.html">风雷益</a>
+<a href="gua/25-wuwang.html">天雷无妄</a>
+<a href="gua/21-shihe.html">火雷噬嗑</a>
+<a href="gua/27-yi.html">山雷颐</a>
+<a href="gua/18-gu.html">山风蛊</a>
+</div></div>
+<div class="palace-block"><h3>离宫 · 火</h3><div class="palace-links">
+<a href="gua/30-li.html">离为火</a>
+<a href="gua/56-lv2.html">火山旅</a>
+<a href="gua/50-ding.html">火风鼎</a>
+<a href="gua/64-weiji.html">火水未济</a>
+<a href="gua/04-meng.html">山水蒙</a>
+<a href="gua/59-huan.html">风水涣</a>
+<a href="gua/06-song.html">天水讼</a>
+<a href="gua/13-tongren.html">天火同人</a>
+</div></div>
+<div class="palace-block"><h3>坤宫 · 土</h3><div class="palace-links">
+<a href="gua/02-kun.html">坤为地</a>
+<a href="gua/24-fu.html">地雷复</a>
+<a href="gua/19-lin.html">地泽临</a>
+<a href="gua/11-tai.html">地天泰</a>
+<a href="gua/34-dazhuang.html">雷天大壮</a>
+<a href="gua/43-guai.html">泽天夬</a>
+<a href="gua/05-xu.html">水天需</a>
+<a href="gua/08-bi.html">水地比</a>
+</div></div>
+<div class="palace-block"><h3>兑宫 · 金</h3><div class="palace-links">
+<a href="gua/58-dui.html">兑为泽</a>
+<a href="gua/47-kun2.html">泽水困</a>
+<a href="gua/45-cui.html">泽地萃</a>
+<a href="gua/31-xian.html">泽山咸</a>
+<a href="gua/39-jian.html">水山蹇</a>
+<a href="gua/15-qian2.html">地山谦</a>
+<a href="gua/62-xiaoguo.html">雷山小过</a>
+<a href="gua/54-guimei.html">雷泽归妹</a>
+</div></div>
+    <a class="btn btn--secondary" href="liushisi.html" style="margin-top:8px">查看完整六十四卦索引</a>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <div class="section__head"><p class="eyebrow">常见误读</p><h2>三个容易读错的地方</h2></div>
+    <div class="grid grid--3">
+      <div class="card"><span class="card__num">误读 01</span><h3>见吉卦就断吉</h3>
+        <p>乾、泰、大有这些卦名好看，但卦名只说明结构，不说明用神有没有根。用神不上卦、空破无根，或被月日克住，卦名再好也落不了地。先看用神，再看卦名。</p></div>
+      <div class="card"><span class="card__num">误读 02</span><h3>动爻越多越重视</h3>
+        <p>动爻多只说明变化线索多，不代表每一爻同等重要。先把与用神有生克关系的动爻挑出来，再看变爻是回头生还是回头克；其余动爻可能只是背景。</p></div>
+      <div class="card"><span class="card__num">误读 03</span><h3>只看卦辞不看月日</h3>
+        <p>同一个卦，月建日辰不同，旺衰就不同。卦辞给方向，月日给分量。把卦辞直接当结论，等于把一张地图当成了实时路况。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap wrap--narrow">
+    <div class="section__head"><p class="eyebrow">读盘笔记</p><h2>一则示例：原价续租，房东会不会点头</h2>
+      <p>下面是用排盘器排出的一则示范，问「店铺续租，房东会不会同意按原价再签一年」。只演示读法顺序，不是给读者的结论。</p></div>
+    <h3>泽火革 → 雷火丰</h3>
+    <p class="muted" style="font-size:14px">2026-10-28 09:06 · 丙午年 戊戌月 乙亥日 辛巳时 · 旬空 申酉</p>
+    <div class="table-scroll"><table class="data-table"><caption>示例排盘（上爻到初爻）</caption>
+      <thead><tr><th>六神</th><th>爻位</th><th>世应</th><th>纳甲 / 六亲</th><th>动变</th></tr></thead><tbody>
+      <tr><td>玄武</td><td>上爻</td><td>·</td><td>丁未 土 · 官鬼</td><td>—</td></tr>
+      <tr><td>白虎</td><td>五爻</td><td>旬空 · 动</td><td>丁酉 金 · 父母</td><td>化父母 庚申 金 · 比和</td></tr>
+      <tr><td>腾蛇</td><td>四爻</td><td>世</td><td>丁亥 水 · 兄弟</td><td>—</td></tr>
+      <tr><td>勾陈</td><td>三爻</td><td>伏妻财 戊午 火</td><td>己亥 水 · 兄弟</td><td>—</td></tr>
+      <tr><td>朱雀</td><td>二爻</td><td>·</td><td>己丑 土 · 官鬼</td><td>—</td></tr>
+      <tr><td>青龙</td><td>初爻</td><td>应</td><td>己卯 木 · 子孙</td><td>—</td></tr>
+      </tbody></table></div>
+    <h3 style="margin-top:24px">按什么顺序读</h3>
+    <ol>
+      <li><strong>先看用神。</strong>问续租价钱，以妻财为用。盘里妻财不上卦，伏在三爻兄弟亥水之下，为戊午火。午火在戌月休气，乙亥日又克它，飞神亥水也压着它。钱这一头偏弱，原价直接续签的把握就不大。</li>
+      <li><strong>再看动爻。</strong>五爻父母酉金旬空发动，化出父母申金，为比和。父母主合同与租约；空而发动，像条款还在谈、尚未落纸；动而比和，更像来回磋商，而不是一口回绝。</li>
+      <li><strong>最后看世应。</strong>世在四爻兄弟亥水，应在初爻子孙卯木，世生应。自己更想续，对方并不急；兄弟持世，对求财有分夺之象，预算要留余地。</li>
+    </ol>
+    <div class="callout"><strong>能说到什么，不能说什么</strong>
+      <p>能说到的是：原价直接续签把握不大，但仍有磋商空间，在租金或租期上让一步更容易推进。不能说的是具体哪天签、房东心里怎么想。盘里没有的东西，不要硬加。</p></div>
+    <a class="text-link" href="jiegua.html">把读盘顺序理一遍</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head"><p class="eyebrow">常见问题</p><h2>第一次排盘，常问的几件事</h2></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>六爻排盘需要准备什么？</h3><p>三枚质地相同的硬币或铜钱就够，纸笔用来记六个爻值。也可以直接用本页的摇卦按钮，由浏览器生成随机结果。准备得越简单，越容易把注意力放在问题上。</p></div>
+      <div class="faq-item"><h3>摇卦时问题可以改吗？</h3><p>还没摇完就改问题，用神和世应都会跟着变，读出来的东西容易对不上。建议重新起一卦，一卦只问一件事；如果只是补充时间范围或对象，在摇之前说完整。</p></div>
+      <div class="faq-item"><h3>为什么同一个问题不能反复摇？</h3><p>反复摇，多半是在等一个自己更喜欢的答案。传统上强调一事一卦，不是怕卦不准，而是怕把情绪带进下一次起卦。第一卦读不懂，可以先放一放，或换一个更具体的问法。</p></div>
+      <div class="faq-item"><h3>排盘里的「旬空」是什么意思？</h3><p>按日柱所在的旬，六十甲子里有两个地支轮空。旬空不是「没有」，更像暂时不实：事情可能还停在口头上，或要等出空之后才落地。要结合用神旺衰与动爻看，不要见空就断空。</p></div>
+      <div class="faq-item"><h3>六爻和八字有什么区别？</h3><p>八字排出生时间，看长期的大运流年；六爻问的是一件事，起一卦读一件事。一个关心人的时间结构，一个关心事情当下的关系。用八字的「命好命坏」去套六爻，最容易把具体问题读空。</p></div>
+      <div class="faq-item"><h3>网站会保存我的问题和卦象吗？</h3><p>起卦和排盘都在浏览器本地完成，问题和卦象不会上传。只有你主动点「保存到本机」，记录才会写进这台设备的 localStorage；分享链接也不包含所问之事。</p></div>
+    </div>
+    <div class="btn-row"><a class="btn btn--primary" href="paipan.html">开始排盘</a><a class="btn btn--secondary" href="faq.html">更多常见问题</a></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="观爻首页"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16M4 8h6.5M13.5 8H20M4 12h16M4 16h6.5M13.5 16H20M4 20h16"/></svg></span><span class="brand__text">观爻</span></a>
+        <p>三枚铜钱，六次成爻。把起卦、装卦、取用神和读动变拆开讲清楚；排盘在浏览器本地完成，问题和卦象不上传。</p>
+        <span class="footer-seal">本地计算 · 无需登录</span>
+      </div>
+      <div class="footer-col"><h2>排盘与卦象</h2><ul>
+        <li><a href="paipan.html">在线六爻排盘</a></li><li><a href="liushisi.html">六十四卦速查</a></li>
+        <li><a href="zhuanggu.html">装卦规则</a></li><li><a href="yongshen.html">取用神</a></li>
+        <li><a href="jiegua.html">解卦方法</a></li></ul></div>
+      <div class="footer-col"><h2>读与查</h2><ul>
+        <li><a href="rumen.html">六爻入门</a></li><li><a href="faq.html">常见问题</a></li>
+        <li><a href="notes/index.html">六爻笔记</a></li><li><a href="notes/tongqian.html">铜钱起卦的细节</a></li>
+        <li><a href="notes/dongyao.html">动爻怎么看</a></li></ul></div>
+      <div class="footer-col"><h2>关于本站</h2><ul>
+        <li><a href="about.html">关于观爻</a></li><li><a href="privacy.html">隐私说明</a></li>
+        <li><a href="terms.html">使用条款</a></li><li><a href="sitemap.xml">站点地图</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 观爻 · windowshht.github.io/guanyao</p>
+      <p class="footer-disclaimer">六爻属于传统民俗文化。本站内容供学习与参考，不构成医疗、法律、投资等专业建议。</p>
+      <p><a href="privacy.html">隐私说明</a> · <a href="terms.html">使用条款</a> · <a href="sitemap.xml">站点地图</a> · <a href="#top">回到顶部</a></p>
+    </div>
+  </div>
+</footer>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script src="assets/js/data.js?v=7" defer></script>
+<script src="assets/js/ganzhi.js?v=7" defer></script>
+<script src="assets/js/paipan.js?v=7" defer></script>
+<script src="assets/js/tool.js?v=7" defer></script>
+<script src="assets/js/site.js?v=7" defer></script>
+</body>
+</html>
